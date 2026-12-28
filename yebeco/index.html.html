@@ -1,0 +1,1417 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yebeco — Briquette & Coconut Derivatives Manufacturer | Wonogiri, Indonesia</title>
+  <meta name="description" content="Yebeco is an eco-industrial manufacturer of high-calorific coconut shell charcoal briquettes, copra, and coconut oil based in Wonogiri, Central Java, Indonesia. Serving local and global export markets." />
+
+  <!-- Google Fonts: Plus Jakarta Sans (Headings) & Inter (Body/Tables) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: '#113818',
+            'forest-dark': '#0b2510',
+            leaf: '#2DA338',
+            'leaf-hover': '#24872d',
+            charcoal: '#1E2421',
+            muted: '#4B5563',
+            surface: '#F8FAF8',
+          },
+          fontFamily: {
+            heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+            sans: ['"Inter"', 'sans-serif'],
+          },
+          boxShadow: {
+            soft: '0 10px 30px -10px rgba(17, 56, 24, 0.08)',
+            card: '0 4px 20px -2px rgba(17, 56, 24, 0.06)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #1E2421;
+      background-color: #FFFFFF;
+    }
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F8FAF8;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5cb;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a894;
+    }
+    /* Modal animation */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(16px) scale(0.99); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .animate-fade-in {
+      animation: fadeIn 0.2s ease-out forwards;
+    }
+    .animate-slide-up {
+      animation: slideUp 0.25s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-leaf/20 selection:text-forest">
+
+  <!-- ==================== STICKY NAVBAR ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <!-- Logo -->
+        <a href="#home" class="flex items-center gap-2.5 group focus:outline-none" aria-label="Yebeco Home">
+          <!-- Custom Inline SVG Logo recreating the Yebeco motif -->
+          <svg class="h-10 w-auto transition-transform duration-200 group-hover:scale-105" viewBox="0 0 180 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Right 3 Deep Forest Green curved bands -->
+            <path d="M29 44C30 28 41 14 58 10V16C45 19 36 30 35 44H29Z" fill="#113818"/>
+            <path d="M21 44C23 23 36 8 58 3V9C40 13 29 26 27 44H21Z" fill="#113818"/>
+            <path d="M37 44C38 33 46 23 58 19V25C49 28 44 35 43 44H37Z" fill="#113818"/>
+            <!-- Left 3 Vibrant Leaf Green curved bands overlapping -->
+            <path d="M29 44C28 28 17 14 0 10V16C13 19 22 30 23 44H29Z" fill="#2DA338"/>
+            <path d="M37 44C35 23 22 8 0 3V9C18 13 29 26 31 44H37Z" fill="#2DA338"/>
+            <path d="M21 44C20 33 12 23 0 19V25C9 28 14 35 15 44H21Z" fill="#2DA338"/>
+            <!-- Wordmark -->
+            <text x="66" y="38" fill="#113818" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="27" letter-spacing="-0.03em">Yebeco</text>
+          </svg>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-8" aria-label="Main Navigation">
+          <a href="#home" data-i18n="nav_home" class="text-sm font-medium text-charcoal hover:text-leaf transition-colors">Home</a>
+          <a href="#company-profile" data-i18n="nav_profile" class="text-sm font-medium text-charcoal hover:text-leaf transition-colors">Company Profile</a>
+          <a href="#products" data-i18n="nav_products" class="text-sm font-medium text-charcoal hover:text-leaf transition-colors">Products</a>
+          <a href="#inquiry" data-i18n="nav_inquiry" class="text-sm font-medium text-charcoal hover:text-leaf transition-colors">Business Inquiry</a>
+        </nav>
+
+        <!-- Right Controls: Language Switcher + CTA -->
+        <div class="hidden md:flex items-center gap-4">
+          <!-- Bilingual Switcher -->
+          <div class="inline-flex items-center bg-surface border border-gray-200 rounded-lg p-1" role="group" aria-label="Language Switcher">
+            <button type="button" onclick="setLanguage('en')" id="lang-btn-en" class="px-2.5 py-1 text-xs font-bold rounded-md transition-all bg-forest text-white shadow-sm">EN</button>
+            <button type="button" onclick="setLanguage('id')" id="lang-btn-id" class="px-2.5 py-1 text-xs font-bold rounded-md transition-all text-muted hover:text-forest">ID</button>
+          </div>
+          <!-- Quick CTA -->
+          <a href="#inquiry" data-i18n="nav_cta" class="inline-flex items-center justify-center px-4 py-2.5 text-sm font-semibold text-white bg-leaf hover:bg-leaf-hover rounded-xl shadow-sm transition-all">
+            Request Quote
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <div class="flex md:hidden items-center gap-2">
+          <div class="inline-flex items-center bg-surface border border-gray-200 rounded-lg p-0.5">
+            <button type="button" onclick="setLanguage('en')" id="lang-btn-en-mobile" class="px-2 py-1 text-xs font-bold rounded-md transition-all bg-forest text-white">EN</button>
+            <button type="button" onclick="setLanguage('id')" id="lang-btn-id-mobile" class="px-2 py-1 text-xs font-bold rounded-md transition-all text-muted">ID</button>
+          </div>
+          <button type="button" id="mobile-menu-toggle" class="p-2.5 rounded-xl text-forest hover:bg-surface focus:outline-none focus:ring-2 focus:ring-leaf" aria-label="Open Menu">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-drawer" class="hidden md:hidden bg-white border-t border-gray-100 shadow-lg">
+      <div class="px-4 pt-3 pb-5 space-y-2">
+        <a href="#home" onclick="closeMobileMenu()" data-i18n="nav_home" class="block px-4 py-3 rounded-xl text-base font-medium text-charcoal hover:bg-surface hover:text-leaf">Home</a>
+        <a href="#company-profile" onclick="closeMobileMenu()" data-i18n="nav_profile" class="block px-4 py-3 rounded-xl text-base font-medium text-charcoal hover:bg-surface hover:text-leaf">Company Profile</a>
+        <a href="#products" onclick="closeMobileMenu()" data-i18n="nav_products" class="block px-4 py-3 rounded-xl text-base font-medium text-charcoal hover:bg-surface hover:text-leaf">Products</a>
+        <a href="#inquiry" onclick="closeMobileMenu()" data-i18n="nav_inquiry" class="block px-4 py-3 rounded-xl text-base font-medium text-charcoal hover:bg-surface hover:text-leaf">Business Inquiry</a>
+        <div class="pt-2">
+          <a href="#inquiry" onclick="closeMobileMenu()" data-i18n="nav_cta" class="block w-full text-center px-4 py-3 text-sm font-semibold text-white bg-leaf hover:bg-leaf-hover rounded-xl shadow-sm">
+            Request Quote
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="relative overflow-hidden bg-gradient-to-b from-surface via-white to-white pt-10 pb-16 lg:pt-20 lg:pb-24">
+      <!-- Subtle Decorative Background Glow -->
+      <div class="absolute top-0 right-0 -translate-y-1/4 translate-x-1/4 w-[500px] h-[500px] bg-leaf/5 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Left Copy -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest/5 border border-forest/10 text-forest text-xs sm:text-sm font-semibold">
+              <span class="w-2 h-2 rounded-full bg-leaf animate-pulse"></span>
+              <span data-i18n="hero_badge">Wonogiri, Central Java • Local & Global Export Manufacturer</span>
+            </div>
+
+            <h1 data-i18n="hero_title" class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-forest leading-tight tracking-tight">
+              Premium Coconut Charcoal Briquettes & Natural Coconut Derivatives
+            </h1>
+
+            <p data-i18n="hero_subtitle" class="text-base sm:text-lg text-muted leading-relaxed max-w-2xl">
+              Direct factory production from Wonogiri, Indonesia. We supply high-calorific briquettes, graded charcoal, copra, and coconut oil with strict laboratory quality control for domestic marketplaces and international B2B buyers.
+            </p>
+
+            <!-- Hero CTAs -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
+              <a href="#products" data-i18n="hero_cta_catalog" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm sm:text-base font-semibold text-white bg-leaf hover:bg-leaf-hover rounded-xl shadow-md hover:shadow-lg transition-all">
+                <span>Explore Product Catalog</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </a>
+              <a href="#inquiry" data-i18n="hero_cta_inquiry" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm sm:text-base font-semibold text-forest bg-white hover:bg-surface border border-forest/20 rounded-xl shadow-sm transition-all">
+                <svg class="w-4 h-4 text-leaf" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                <span>Business Inquiry</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Visual Hero Card -->
+          <div class="lg:col-span-5">
+            <div class="relative rounded-3xl overflow-hidden bg-charcoal shadow-2xl border border-gray-800 group">
+              <img
+                src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80"
+                alt="Yebeco High Calorific Charcoal Briquettes"
+                onerror="this.onerror=null; this.src='https://placehold.co/900x700/1E2421/2DA338?text=Yebeco+Export+Briquettes';"
+                class="w-full h-72 sm:h-96 object-cover opacity-85 group-hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/40 to-transparent"></div>
+              <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="px-2.5 py-1 text-xs font-bold uppercase tracking-wider bg-leaf text-white rounded-lg" data-i18n="hero_card_tag">Export Grade A</span>
+                  <span class="text-xs text-gray-300 font-medium">FOB Semarang / Jakarta</span>
+                </div>
+                <h2 class="text-xl font-bold font-heading" data-i18n="hero_card_title">High-Calorific Shisha & BBQ Briquettes</h2>
+                <p class="text-xs sm:text-sm text-gray-300 mt-1" data-i18n="hero_card_desc">Low ash (&lt;2.5%), 7,200+ kcal/kg, odorless, smokeless, and OEM private label ready.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Key Factory Metrics -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mt-12 lg:mt-16">
+          <div class="bg-white border border-gray-100 rounded-2xl p-5 shadow-card">
+            <div class="text-2xl sm:text-3xl font-extrabold text-forest font-heading">250+ <span class="text-leaf text-lg" data-i18n="metric_tons">Tons/Mo</span></div>
+            <p class="text-xs sm:text-sm text-muted mt-1" data-i18n="metric_1_desc">Consistent monthly production capacity</p>
+          </div>
+          <div class="bg-white border border-gray-100 rounded-2xl p-5 shadow-card">
+            <div class="text-2xl sm:text-3xl font-extrabold text-forest font-heading">Wonogiri</div>
+            <p class="text-xs sm:text-sm text-muted mt-1" data-i18n="metric_2_desc">Direct manufacturing hub in Central Java</p>
+          </div>
+          <div class="bg-white border border-gray-100 rounded-2xl p-5 shadow-card">
+            <div class="text-2xl sm:text-3xl font-extrabold text-forest font-heading">100% <span class="text-leaf text-lg" data-i18n="metric_natural">Natural</span></div>
+            <p class="text-xs sm:text-sm text-muted mt-1" data-i18n="metric_3_desc">Selected coconut shells & eco-friendly sourcing</p>
+          </div>
+          <div class="bg-white border border-gray-100 rounded-2xl p-5 shadow-card">
+            <div class="text-2xl sm:text-3xl font-extrabold text-forest font-heading" data-i18n="metric_4_title">Dual Market</div>
+            <p class="text-xs sm:text-sm text-muted mt-1" data-i18n="metric_4_desc">Local marketplace retail & global B2B export</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== COMPANY PROFILE SECTION ==================== -->
+    <section id="company-profile" class="py-16 lg:py-24 bg-surface border-y border-gray-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <span class="text-xs font-bold uppercase tracking-widest text-leaf" data-i18n="profile_eyebrow">Company Profile</span>
+          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-forest mt-2" data-i18n="profile_title">
+            Trusted Indonesian Manufacturer of Charcoal & Coconut Commodities
+          </h2>
+          <p class="text-muted mt-4 leading-relaxed text-sm sm:text-base" data-i18n="profile_desc">
+            Operating from Wonogiri, Central Java, Yebeco bridges sustainable Indonesian agricultural resources with global industrial and culinary demand. By controlling every stage from raw material selection to oven drying and container loading, we guarantee consistent quality for every shipment.
+          </p>
+        </div>
+
+        <!-- 4-Step Quality Control Pipeline -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-10">
+          <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-card">
+            <div class="w-10 h-10 rounded-xl bg-forest/10 text-forest font-heading font-bold flex items-center justify-center mb-4">01</div>
+            <h3 class="text-base font-bold text-forest" data-i18n="step_1_title">Raw Material Sourcing</h3>
+            <p class="text-sm text-muted mt-2" data-i18n="step_1_desc">Mature coconut shells, hardwood, and bamboo sourced directly from vetted Indonesian farmers.</p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-card">
+            <div class="w-10 h-10 rounded-xl bg-forest/10 text-forest font-heading font-bold flex items-center justify-center mb-4">02</div>
+            <h3 class="text-base font-bold text-forest" data-i18n="step_2_title">Carbonization & Processing</h3>
+            <p class="text-sm text-muted mt-2" data-i18n="step_2_desc">Controlled kiln carbonization, fine sieving, natural tapioca binding, and precision molding.</p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-card">
+            <div class="w-10 h-10 rounded-xl bg-forest/10 text-forest font-heading font-bold flex items-center justify-center mb-4">03</div>
+            <h3 class="text-base font-bold text-forest" data-i18n="step_3_title">Lab Quality Control</h3>
+            <p class="text-sm text-muted mt-2" data-i18n="step_3_desc">Strict batch testing for calorific value, moisture, ash content, drop test, and burning duration.</p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-card">
+            <div class="w-10 h-10 rounded-xl bg-leaf/15 text-leaf font-heading font-bold flex items-center justify-center mb-4">04</div>
+            <h3 class="text-base font-bold text-forest" data-i18n="step_4_title">Custom Packaging & Export</h3>
+            <p class="text-sm text-muted mt-2" data-i18n="step_4_desc">OEM master boxes, inner plastics, SHT certification readiness, and FCL/LCL loading.</p>
+          </div>
+        </div>
+
+        <!-- Logistics Badges + Wonogiri Factory Map Card -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mt-10 items-stretch">
+          <div class="lg:col-span-7 bg-forest text-white rounded-3xl p-6 sm:p-8 flex flex-col justify-between">
+            <div>
+              <h3 class="text-xl font-bold font-heading" data-i18n="logistics_title">Export & Domestic Fulfillment</h3>
+              <p class="text-sm text-gray-300 mt-2" data-i18n="logistics_desc">Flexible order channels tailored for international importers, local distributors, and retail consumers.</p>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-6">
+                <div class="bg-white/10 border border-white/10 rounded-xl p-4">
+                  <div class="text-xs text-leaf font-bold uppercase tracking-wider" data-i18n="log_badge_1_top">Export Ports</div>
+                  <div class="text-sm font-semibold mt-1">FOB Tanjung Emas & Tanjung Priok</div>
+                </div>
+                <div class="bg-white/10 border border-white/10 rounded-xl p-4">
+                  <div class="text-xs text-leaf font-bold uppercase tracking-wider" data-i18n="log_badge_2_top">Packaging</div>
+                  <div class="text-sm font-semibold mt-1" data-i18n="log_badge_2_val">OEM / Private Label Ready</div>
+                </div>
+                <div class="bg-white/10 border border-white/10 rounded-xl p-4">
+                  <div class="text-xs text-leaf font-bold uppercase tracking-wider" data-i18n="log_badge_3_top">Domestic</div>
+                  <div class="text-sm font-semibold mt-1" data-i18n="log_badge_3_val">Marketplace & Wholesale</div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-6 pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-3 text-xs text-gray-300">
+              <span data-i18n="logistics_docs">Export Docs: COA, MSDS, SHT (Self-Heating Test), Phytosanitary</span>
+              <a href="#inquiry" class="text-leaf hover:underline font-semibold" data-i18n="logistics_cta">Request Sample &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Wonogiri Factory Card -->
+          <div class="lg:col-span-5 bg-white rounded-3xl p-6 border border-gray-200 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="inline-flex items-center gap-1.5 text-xs font-bold text-forest bg-surface px-3 py-1 rounded-full border border-gray-200">
+                  <svg class="w-3.5 h-3.5 text-leaf" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/></svg>
+                  Wonogiri, Central Java
+                </span>
+                <span class="text-xs text-muted">IDN (-7.8168, 110.9261)</span>
+              </div>
+              <h3 class="text-lg font-bold text-forest mt-4" data-i18n="factory_title">Yebeco Production Facility</h3>
+              <p class="text-sm text-muted mt-1" data-i18n="factory_address">Jl. Raya Wonogiri – Ponorogo KM 5, Wonogiri, Central Java 57615, Indonesia</p>
+            </div>
+            <!-- Stylized Map Preview -->
+            <div class="mt-4 relative rounded-2xl overflow-hidden bg-surface border border-gray-200 h-32 flex items-center justify-center">
+              <svg class="absolute inset-0 w-full h-full opacity-25 text-forest" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+                    <path d="M 24 0 L 0 0 0 24" fill="none" stroke="currentColor" stroke-width="0.6"/>
+                  </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#grid)" />
+              </svg>
+              <a href="https://maps.google.com/?q=Wonogiri,Central+Java,Indonesia" target="_blank" rel="noopener noreferrer" class="relative z-10 inline-flex items-center gap-2 px-4 py-2 bg-white hover:bg-forest hover:text-white text-forest text-xs font-semibold rounded-xl shadow-md border border-gray-200 transition-all">
+                <svg class="w-4 h-4 text-leaf" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                <span data-i18n="factory_map_btn">Open Factory Location in Google Maps</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PRODUCT CATALOG SECTION ==================== -->
+    <section id="products" class="py-16 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Header & Search -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-leaf" data-i18n="catalog_eyebrow">Product Catalog</span>
+            <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-forest mt-2" data-i18n="catalog_title">
+              Explore Our Export & Retail Products
+            </h2>
+            <p class="text-sm sm:text-base text-muted mt-2 max-w-2xl" data-i18n="catalog_subtitle">
+              Click any product to view full technical specifications, MOQ, dynamic marketplace links, or send a direct business inquiry.
+            </p>
+          </div>
+
+          <!-- Search Input -->
+          <div class="w-full md:w-72">
+            <div class="relative">
+              <input
+                type="text"
+                id="catalog-search"
+                oninput="renderCatalog()"
+                placeholder="Search products..."
+                data-i18n-placeholder="search_placeholder"
+                class="w-full pl-10 pr-4 py-2.5 text-sm bg-surface border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-leaf focus:border-transparent transition-all"
+              />
+              <svg class="w-4 h-4 text-muted absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap items-center gap-2.5 mt-8 pb-2" role="tablist" aria-label="Product Categories">
+          <button type="button" onclick="setCategory('all')" id="tab-all" class="category-tab px-4 py-2.5 text-sm font-semibold rounded-xl transition-all bg-forest text-white shadow-sm">
+            <span data-i18n="cat_all">All Products</span> <span class="ml-1 text-xs opacity-80">(8)</span>
+          </button>
+          <button type="button" onclick="setCategory('charcoal')" id="tab-charcoal" class="category-tab px-4 py-2.5 text-sm font-semibold rounded-xl transition-all bg-surface text-charcoal hover:bg-gray-100 border border-gray-200">
+            <span>Charcoal</span> <span class="ml-1 text-xs opacity-70">(5)</span>
+          </button>
+          <button type="button" onclick="setCategory('copra')" id="tab-copra" class="category-tab px-4 py-2.5 text-sm font-semibold rounded-xl transition-all bg-surface text-charcoal hover:bg-gray-100 border border-gray-200">
+            <span>Copra</span> <span class="ml-1 text-xs opacity-70">(2)</span>
+          </button>
+          <button type="button" onclick="setCategory('oil')" id="tab-oil" class="category-tab px-4 py-2.5 text-sm font-semibold rounded-xl transition-all bg-surface text-charcoal hover:bg-gray-100 border border-gray-200">
+            <span>Oil</span> <span class="ml-1 text-xs opacity-70">(1)</span>
+          </button>
+        </div>
+
+        <!-- Product Grid (Populated by JS) -->
+        <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-6">
+          <!-- Cards injected dynamically -->
+        </div>
+
+        <!-- Empty State -->
+        <div id="catalog-empty" class="hidden text-center py-16 bg-surface rounded-2xl border border-dashed border-gray-300 mt-6">
+          <p class="text-forest font-semibold" data-i18n="catalog_empty">No products matched your search.</p>
+          <button type="button" onclick="resetCatalogFilters()" class="mt-3 text-sm font-semibold text-leaf hover:underline" data-i18n="catalog_reset">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BUSINESS INQUIRY SECTION ==================== -->
+    <section id="inquiry" class="py-16 lg:py-24 bg-surface border-t border-gray-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <!-- Left: Direct Contact Info -->
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-leaf" data-i18n="inquiry_eyebrow">Business Inquiry</span>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-forest mt-2" data-i18n="inquiry_title">
+                Request Export Quotation or Wholesale Pricing
+              </h2>
+              <p class="text-sm sm:text-base text-muted mt-3 leading-relaxed" data-i18n="inquiry_subtitle">
+                Looking for container-load shipments, OEM private label briquettes, or bulk copra & oil supply? Fill out the form and our Wonogiri export desk will reply within 24 hours.
+              </p>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 border border-gray-200 shadow-card space-y-5">
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-leaf/10 text-leaf flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                </div>
+                <div>
+                  <div class="text-xs font-bold uppercase text-muted" data-i18n="contact_email_label">Official Export & Sales Email</div>
+                  <a href="mailto:sales@yebeco.com" class="text-base font-bold text-forest hover:text-leaf">sales@yebeco.com</a>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-leaf/10 text-leaf flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                </div>
+                <div>
+                  <div class="text-xs font-bold uppercase text-muted" data-i18n="contact_factory_label">Production Factory</div>
+                  <div class="text-sm font-semibold text-charcoal mt-0.5">Wonogiri, Central Java 57615, Indonesia</div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-leaf/10 text-leaf flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <div>
+                  <div class="text-xs font-bold uppercase text-muted" data-i18n="contact_hours_label">Business Hours</div>
+                  <div class="text-sm font-semibold text-charcoal mt-0.5" data-i18n="contact_hours_val">Mon – Sat: 08:00 – 17:00 WIB (GMT+7)</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Validated Business Inquiry Form -->
+          <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 border border-gray-200 shadow-soft">
+            <form id="inquiry-form" novalidate class="space-y-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="inq-name" class="block text-xs font-bold uppercase tracking-wider text-forest mb-1.5" data-i18n="form_name">Full Name *</label>
+                  <input type="text" id="inq-name" name="name" required class="w-full px-4 py-3 text-sm bg-surface border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-leaf" placeholder="John Doe" />
+                  <p class="hidden text-xs text-red-600 mt-1" id="err-name" data-i18n="err_required">This field is required.</p>
+                </div>
+                <div>
+                  <label for="inq-company" class="block text-xs font-bold uppercase tracking-wider text-forest mb-1.5" data-i18n="form_company">Company Name</label>
+                  <input type="text" id="inq-company" name="company" class="w-full px-4 py-3 text-sm bg-surface border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-leaf" placeholder="PT / Global Trading Co." />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="inq-email" class="block text-xs font-bold uppercase tracking-wider text-forest mb-1.5" data-i18n="form_email">Business Email *</label>
+                  <input type="email" id="inq-email" name="email" required class="w-full px-4 py-3 text-sm bg-surface border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-leaf" placeholder="buyer@company.com" />
+                  <p class="hidden text-xs text-red-600 mt-1" id="err-email" data-i18n="err_email">Please enter a valid email address.</p>
+                </div>
+                <div>
+                  <label for="inq-phone" class="block text-xs font-bold uppercase tracking-wider text-forest mb-1.5" data-i18n="form_phone">Phone / WhatsApp *</label>
+                  <input type="tel" id="inq-phone" name="phone" required class="w-full px-4 py-3 text-sm bg-surface border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-leaf" placeholder="+62 812..." />
+                  <p class="hidden text-xs text-red-600 mt-1" id="err-phone" data-i18n="err_required">This field is required.</p>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="inq-country" class="block text-xs font-bold uppercase tracking-wider text-forest mb-1.5" data-i18n="form_country">Destination Country *</label>
+                  <input type="text" id="inq-country" name="country" required class="w-full px-4 py-3 text-sm bg-surface border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-leaf" placeholder="e.g. Germany, UAE, Indonesia" />
+                  <p class="hidden text-xs text-red-600 mt-1" id="err-country" data-i18n="err_required">This field is required.</p>
+                </div>
+                <div>
+                  <label for="inq-product" class="block text-xs font-bold uppercase tracking-wider text-forest mb-1.5" data-i18n="form_product">Product Interest *</label>
+                  <select id="inq-product" name="product" required class="w-full px-4 py-3 text-sm bg-surface border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-leaf">
+                    <!-- Populated dynamically by JS -->
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="inq-quantity" class="block text-xs font-bold uppercase tracking-wider text-forest mb-1.5" data-i18n="form_quantity">Estimated Order Volume / MOQ</label>
+                <input type="text" id="inq-quantity" name="quantity" class="w-full px-4 py-3 text-sm bg-surface border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-leaf" placeholder="e.g. 1 x 20ft FCL (18 Tons) / 500 kg sample" />
+              </div>
+
+              <div>
+                <label for="inq-message" class="block text-xs font-bold uppercase tracking-wider text-forest mb-1.5" data-i18n="form_message">Specifications & Message *</label>
+                <textarea id="inq-message" name="message" rows="4" required class="w-full px-4 py-3 text-sm bg-surface border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-leaf" placeholder="Tell us your target specs, packaging needs (OEM/Master Box), or destination port..."></textarea>
+                <p class="hidden text-xs text-red-600 mt-1" id="err-message" data-i18n="err_required">This field is required.</p>
+              </div>
+
+              <button type="submit" class="w-full py-3.5 px-6 text-sm sm:text-base font-bold text-white bg-leaf hover:bg-leaf-hover rounded-xl shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+                <span data-i18n="form_submit">Send Business Inquiry</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-forest text-white pt-14 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-white/10">
+        <!-- Brand -->
+        <div class="md:col-span-5 space-y-4">
+          <!-- Light Version of Yebeco SVG Logo -->
+          <svg class="h-10 w-auto" viewBox="0 0 180 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M29 44C30 28 41 14 58 10V16C45 19 36 30 35 44H29Z" fill="#FFFFFF"/>
+            <path d="M21 44C23 23 36 8 58 3V9C40 13 29 26 27 44H21Z" fill="#FFFFFF"/>
+            <path d="M37 44C38 33 46 23 58 19V25C49 28 44 35 43 44H37Z" fill="#FFFFFF"/>
+            <path d="M29 44C28 28 17 14 0 10V16C13 19 22 30 23 44H29Z" fill="#2DA338"/>
+            <path d="M37 44C35 23 22 8 0 3V9C18 13 29 26 31 44H37Z" fill="#2DA338"/>
+            <path d="M21 44C20 33 12 23 0 19V25C9 28 14 35 15 44H21Z" fill="#2DA338"/>
+            <text x="66" y="38" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="27" letter-spacing="-0.03em">Yebeco</text>
+          </svg>
+          <p class="text-sm text-gray-300 max-w-sm leading-relaxed" data-i18n="footer_desc">
+            Eco-industrial briquette & coconut derivatives manufacturer in Wonogiri, Central Java. Delivering export-grade quality to global and domestic partners.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="md:col-span-3 space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-widest text-leaf" data-i18n="footer_nav">Navigation</h4>
+          <ul class="space-y-2 text-sm text-gray-300">
+            <li><a href="#home" data-i18n="nav_home" class="hover:text-white transition-colors">Home</a></li>
+            <li><a href="#company-profile" data-i18n="nav_profile" class="hover:text-white transition-colors">Company Profile</a></li>
+            <li><a href="#products" data-i18n="nav_products" class="hover:text-white transition-colors">Products</a></li>
+            <li><a href="#inquiry" data-i18n="nav_inquiry" class="hover:text-white transition-colors">Business Inquiry</a></li>
+          </ul>
+        </div>
+
+        <!-- Categories -->
+        <div class="md:col-span-4 space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-widest text-leaf" data-i18n="footer_cats">Product Categories</h4>
+          <ul class="space-y-2 text-sm text-gray-300">
+            <li><a href="#products" onclick="setCategory('charcoal')" class="hover:text-white transition-colors">Charcoal (Briquette, Shell, Granules, Wood, Bamboo)</a></li>
+            <li><a href="#products" onclick="setCategory('copra')" class="hover:text-white transition-colors">Copra (Black Copra & White Copra)</a></li>
+            <li><a href="#products" onclick="setCategory('oil')" class="hover:text-white transition-colors">Oil (Crude Coconut Oil / CNO)</a></li>
+          </ul>
+          <p class="text-xs text-gray-400 pt-2">Wonogiri, Central Java, Indonesia • sales@yebeco.com</p>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-400">
+        <p>&copy; <span id="year"></span> Yebeco Indonesia. <span data-i18n="footer_rights">All rights reserved.</span></p>
+        <p class="text-gray-400">UI Mockup Preview • Full-Stack Architecture Ready</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== PRODUCT DETAIL MODAL ==================== -->
+  <div id="product-modal" class="hidden fixed inset-0 z-50 overflow-y-auto" aria-labelledby="modal-title" role="dialog" aria-modal="true">
+    <!-- Backdrop -->
+    <div class="fixed inset-0 bg-charcoal/70 backdrop-blur-sm animate-fade-in" onclick="closeProductModal()"></div>
+
+    <!-- Modal Panel -->
+    <div class="relative min-h-screen sm:min-h-0 sm:my-8 max-w-4xl mx-auto flex items-center justify-center p-0 sm:p-4">
+      <div class="relative bg-white w-full sm:rounded-3xl shadow-2xl overflow-hidden animate-slide-up flex flex-col max-h-screen sm:max-h-[90vh]">
+        <!-- Top Bar -->
+        <div class="flex items-center justify-between px-5 sm:px-7 py-4 border-b border-gray-100 bg-surface">
+          <nav class="text-xs text-muted flex items-center gap-1.5 truncate" id="modal-breadcrumb">
+            <!-- Injected dynamically -->
+          </nav>
+          <button type="button" onclick="closeProductModal()" class="p-2 rounded-xl text-muted hover:text-forest hover:bg-gray-200/60 transition-colors" aria-label="Close Modal">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+
+        <!-- Scrollable Content -->
+        <div class="overflow-y-auto p-5 sm:p-7 pb-24 sm:pb-7 space-y-6" id="modal-body">
+          <!-- Injected dynamically -->
+        </div>
+
+        <!-- Mobile Sticky Bottom Bar (Inside Modal) -->
+        <div id="modal-mobile-bar" class="sm:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 p-3 flex items-center gap-2.5 shadow-lg z-20">
+          <!-- Injected dynamically -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== INQUIRY CONFIRMATION MODAL ==================== -->
+  <div id="inquiry-modal" class="hidden fixed inset-0 z-50 overflow-y-auto" role="dialog" aria-modal="true">
+    <div class="fixed inset-0 bg-charcoal/70 backdrop-blur-sm animate-fade-in" onclick="closeInquiryModal()"></div>
+    <div class="relative min-h-screen flex items-center justify-center p-4">
+      <div class="relative bg-white max-w-lg w-full rounded-3xl shadow-2xl p-6 sm:p-8 animate-slide-up">
+        <div class="w-12 h-12 rounded-2xl bg-leaf/15 text-leaf flex items-center justify-center mb-4">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+        </div>
+        <h3 class="text-xl font-extrabold text-forest font-heading" data-i18n="inq_modal_title">Inquiry Ready to Send!</h3>
+        <p class="text-sm text-muted mt-1.5" data-i18n="inq_modal_desc">
+          In the live production website, this payload is saved to the database and emailed directly via SMTP. Here is your structured inquiry preview:
+        </p>
+
+        <div id="inquiry-preview-box" class="mt-4 bg-surface border border-gray-200 rounded-2xl p-4 text-xs text-charcoal space-y-1.5 font-mono overflow-x-auto">
+          <!-- Payload injected here -->
+        </div>
+
+        <div class="mt-6 flex flex-col sm:flex-row gap-3">
+          <a id="mailto-link" href="#" class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 text-sm font-bold text-white bg-leaf hover:bg-leaf-hover rounded-xl transition-all">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            <span data-i18n="inq_modal_mailto">Open in Email Client</span>
+          </a>
+          <button type="button" onclick="closeInquiryModal()" class="px-5 py-3 text-sm font-semibold text-forest bg-surface hover:bg-gray-200 rounded-xl transition-all" data-i18n="inq_modal_close">
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== APPLICATION SCRIPT ==================== -->
+  <script>
+    // 1. TRANSLATION DICTIONARY (EN & ID)
+    const i18n = {
+      en: {
+        nav_home: 'Home',
+        nav_profile: 'Company Profile',
+        nav_products: 'Products',
+        nav_inquiry: 'Business Inquiry',
+        nav_cta: 'Request Quote',
+        hero_badge: 'Wonogiri, Central Java • Local & Global Export Manufacturer',
+        hero_title: 'Premium Coconut Charcoal Briquettes & Natural Coconut Derivatives',
+        hero_subtitle: 'Direct factory production from Wonogiri, Indonesia. We supply high-calorific briquettes, graded charcoal, copra, and coconut oil with strict laboratory quality control for domestic marketplaces and international B2B buyers.',
+        hero_cta_catalog: 'Explore Product Catalog',
+        hero_cta_inquiry: 'Business Inquiry',
+        hero_card_tag: 'Export Grade A',
+        hero_card_title: 'High-Calorific Shisha & BBQ Briquettes',
+        hero_card_desc: 'Low ash (<2.5%), 7,200+ kcal/kg, odorless, smokeless, and OEM private label ready.',
+        metric_tons: 'Tons/Mo',
+        metric_1_desc: 'Consistent monthly production capacity',
+        metric_2_desc: 'Direct manufacturing hub in Central Java',
+        metric_natural: 'Natural',
+        metric_3_desc: 'Selected coconut shells & eco-friendly sourcing',
+        metric_4_title: 'Dual Market',
+        metric_4_desc: 'Local marketplace retail & global B2B export',
+        profile_eyebrow: 'Company Profile',
+        profile_title: 'Trusted Indonesian Manufacturer of Charcoal & Coconut Commodities',
+        profile_desc: 'Operating from Wonogiri, Central Java, Yebeco bridges sustainable Indonesian agricultural resources with global industrial and culinary demand. By controlling every stage from raw material selection to oven drying and container loading, we guarantee consistent quality for every shipment.',
+        step_1_title: 'Raw Material Sourcing',
+        step_1_desc: 'Mature coconut shells, hardwood, and bamboo sourced directly from vetted Indonesian farmers.',
+        step_2_title: 'Carbonization & Processing',
+        step_2_desc: 'Controlled kiln carbonization, fine sieving, natural tapioca binding, and precision molding.',
+        step_3_title: 'Lab Quality Control',
+        step_3_desc: 'Strict batch testing for calorific value, moisture, ash content, drop test, and burning duration.',
+        step_4_title: 'Custom Packaging & Export',
+        step_4_desc: 'OEM master boxes, inner plastics, SHT certification readiness, and FCL/LCL loading.',
+        logistics_title: 'Export & Domestic Fulfillment',
+        logistics_desc: 'Flexible order channels tailored for international importers, local distributors, and retail consumers.',
+        log_badge_1_top: 'Export Ports',
+        log_badge_2_top: 'Packaging',
+        log_badge_2_val: 'OEM / Private Label Ready',
+        log_badge_3_top: 'Domestic',
+        log_badge_3_val: 'Marketplace & Wholesale',
+        logistics_docs: 'Export Docs: COA, MSDS, SHT (Self-Heating Test), Phytosanitary',
+        logistics_cta: 'Request Sample →',
+        factory_title: 'Yebeco Production Facility',
+        factory_address: 'Jl. Raya Wonogiri – Ponorogo KM 5, Wonogiri, Central Java 57615, Indonesia',
+        factory_map_btn: 'Open Factory Location in Google Maps',
+        catalog_eyebrow: 'Product Catalog',
+        catalog_title: 'Explore Our Export & Retail Products',
+        catalog_subtitle: 'Click any product to view full technical specifications, MOQ, dynamic marketplace links, or send a direct business inquiry.',
+        search_placeholder: 'Search products...',
+        cat_all: 'All Products',
+        catalog_empty: 'No products matched your search.',
+        catalog_reset: 'Reset Filters',
+        view_details: 'View Details',
+        badge_marketplace: 'Marketplace Available',
+        badge_b2b_only: 'B2B / Export Inquiry Only',
+        badge_featured: 'Featured',
+        badge_confirm: 'Pending Client Confirm',
+        modal_specs_title: 'Technical Specifications',
+        modal_moq_label: 'MOQ & Packaging',
+        modal_marketplace_title: 'Order Directly via Marketplace',
+        modal_marketplace_sub: 'Available for retail & small-batch purchases on our official stores:',
+        modal_b2b_title: 'Direct B2B & Bulk Export Channel',
+        modal_b2b_desc: 'This commodity is supplied in bulk/container quantities and is not listed on retail marketplaces. Contact our Wonogiri export desk directly for FOB/CIF pricing and lab specs.',
+        modal_inquire_btn: 'Inquire via Email',
+        modal_marketplace_btn: 'Marketplace',
+        inquiry_eyebrow: 'Business Inquiry',
+        inquiry_title: 'Request Export Quotation or Wholesale Pricing',
+        inquiry_subtitle: 'Looking for container-load shipments, OEM private label briquettes, or bulk copra & oil supply? Fill out the form and our Wonogiri export desk will reply within 24 hours.',
+        contact_email_label: 'Official Export & Sales Email',
+        contact_factory_label: 'Production Factory',
+        contact_hours_label: 'Business Hours',
+        contact_hours_val: 'Mon – Sat: 08:00 – 17:00 WIB (GMT+7)',
+        form_name: 'Full Name *',
+        form_company: 'Company Name',
+        form_email: 'Business Email *',
+        form_phone: 'Phone / WhatsApp *',
+        form_country: 'Destination Country *',
+        form_product: 'Product Interest *',
+        form_quantity: 'Estimated Order Volume / MOQ',
+        form_message: 'Specifications & Message *',
+        form_submit: 'Send Business Inquiry',
+        err_required: 'This field is required.',
+        err_email: 'Please enter a valid email address.',
+        inq_modal_title: 'Inquiry Ready to Send!',
+        inq_modal_desc: 'In the live production website, this payload is saved to the database and emailed directly via SMTP. Here is your structured inquiry preview:',
+        inq_modal_mailto: 'Open in Email Client',
+        inq_modal_close: 'Close',
+        footer_desc: 'Eco-industrial briquette & coconut derivatives manufacturer in Wonogiri, Central Java. Delivering export-grade quality to global and domestic partners.',
+        footer_nav: 'Navigation',
+        footer_cats: 'Product Categories',
+        footer_rights: 'All rights reserved.'
+      },
+      id: {
+        nav_home: 'Beranda',
+        nav_profile: 'Profil Perusahaan',
+        nav_products: 'Katalog Produk',
+        nav_inquiry: 'Inquiry Bisnis',
+        nav_cta: 'Minta Penawaran',
+        hero_badge: 'Wonogiri, Jawa Tengah • Produsen Pasar Lokal & Ekspor',
+        hero_title: 'Produsen Briket Arang Kelapa & Turunan Kelapa Berkualitas Ekspor',
+        hero_subtitle: 'Produksi langsung dari pabrik kami di Wonogiri, Indonesia. Menyediakan briket berkalori tinggi, arang pilihan, kopra, dan minyak kelapa dengan kontrol kualitas ketat untuk marketplace lokal maupun buyer B2B internasional.',
+        hero_cta_catalog: 'Lihat Katalog Produk',
+        hero_cta_inquiry: 'Hubungi / Inquiry Bisnis',
+        hero_card_tag: 'Kualitas Ekspor Grade A',
+        hero_card_title: 'Briket Shisha & BBQ Berkalori Tinggi',
+        hero_card_desc: 'Kadar abu rendah (<2,5%), 7.200+ kkal/kg, tidak berbau, tanpa asap, dan siap kemasan OEM/Private Label.',
+        metric_tons: 'Ton/Bln',
+        metric_1_desc: 'Kapasitas produksi bulanan yang konsisten',
+        metric_2_desc: 'Pusat produksi langsung di Jawa Tengah',
+        metric_natural: 'Alami',
+        metric_3_desc: 'Tempurung kelapa pilihan & ramah lingkungan',
+        metric_4_title: 'Lokal & Ekspor',
+        metric_4_desc: 'Melayani retail marketplace & ekspor B2B',
+        profile_eyebrow: 'Profil Perusahaan',
+        profile_title: 'Produsen Tepercaya Komoditas Arang & Turunan Kelapa Indonesia',
+        profile_desc: 'Berbasis di Wonogiri, Jawa Tengah, Yebeco menghubungkan hasil bumi kelapa Indonesia yang berkelanjutan dengan kebutuhan industri dan kuliner global. Dengan pengawasan penuh dari pemilihan bahan baku hingga pengeringan oven dan stuffing kontainer, kami menjamin konsistensi mutu di setiap pengiriman.',
+        step_1_title: 'Seleksi Bahan Baku',
+        step_1_desc: 'Tempurung kelapa tua, kayu keras, dan bambu pilihan langsung dari petani mitra Indonesia.',
+        step_2_title: 'Karbonisasi & Pengolahan',
+        step_2_desc: 'Pembakaran terkontrol, pengayakan halus, perekat tapioka alami, dan pencetakan presisi.',
+        step_3_title: 'Uji Kualitas Lab',
+        step_3_desc: 'Pengujian rutin nilai kalori, kadar air, kadar abu, uji jatuh (drop test), dan lama nyala.',
+        step_4_title: 'Kemasan Custom & Ekspor',
+        step_4_desc: 'Master box OEM, plastik inner, kesiapan dokumen SHT, serta pengiriman FCL/LCL.',
+        logistics_title: 'Layanan Ekspor & Distribusi Domestik',
+        logistics_desc: 'Jalur pemesanan fleksibel untuk importir internasional, distributor lokal, hingga pembeli retail.',
+        log_badge_1_top: 'Pelabuhan Ekspor',
+        log_badge_2_top: 'Kemasan',
+        log_badge_2_val: 'Siap OEM / Private Label',
+        log_badge_3_top: 'Domestik',
+        log_badge_3_val: 'Marketplace & Grosir',
+        logistics_docs: 'Dokumen Ekspor: COA, MSDS, SHT (Self-Heating Test), Phytosanitary',
+        logistics_cta: 'Minta Sampel →',
+        factory_title: 'Fasilitas Produksi Yebeco',
+        factory_address: 'Jl. Raya Wonogiri – Ponorogo KM 5, Wonogiri, Jawa Tengah 57615, Indonesia',
+        factory_map_btn: 'Buka Lokasi Pabrik di Google Maps',
+        catalog_eyebrow: 'Katalog Produk',
+        catalog_title: 'Jelajahi Produk Ekspor & Retail Kami',
+        catalog_subtitle: 'Klik produk untuk melihat spesifikasi teknis lengkap, MOQ, link marketplace dinamis, atau kirim inquiry bisnis langsung.',
+        search_placeholder: 'Cari produk...',
+        cat_all: 'Semua Produk',
+        catalog_empty: 'Tidak ada produk yang cocok dengan pencarian Anda.',
+        catalog_reset: 'Reset Filter',
+        view_details: 'Lihat Detail',
+        badge_marketplace: 'Tersedia di Marketplace',
+        badge_b2b_only: 'Khusus B2B / Inquiry Ekspor',
+        badge_featured: 'Unggulan',
+        badge_confirm: 'Menunggu Konfirmasi Klien',
+        modal_specs_title: 'Spesifikasi Teknis',
+        modal_moq_label: 'MOQ & Kemasan',
+        modal_marketplace_title: 'Beli Langsung via Marketplace',
+        modal_marketplace_sub: 'Tersedia untuk pembelian retail & partai kecil di toko resmi kami:',
+        modal_b2b_title: 'Jalur Khusus B2B & Ekspor Curah',
+        modal_b2b_desc: 'Komoditas ini dipasok dalam volume grosir/kontainer dan tidak dijual di marketplace retail. Hubungi tim ekspor Wonogiri kami via email untuk penawaran harga FOB/CIF.',
+        modal_inquire_btn: 'Inquiry via Email',
+        modal_marketplace_btn: 'Marketplace',
+        inquiry_eyebrow: 'Inquiry Bisnis',
+        inquiry_title: 'Minta Penawaran Ekspor atau Harga Grosir',
+        inquiry_subtitle: 'Membutuhkan pengiriman kontainer, briket OEM private label, atau pasokan kopra & minyak kelapa? Isi formulir berikut dan tim kami di Wonogiri akan membalas dalam 24 jam.',
+        contact_email_label: 'Email Resmi Ekspor & Penjualan',
+        contact_factory_label: 'Pabrik Produksi',
+        contact_hours_label: 'Jam Operasional',
+        contact_hours_val: 'Senin – Sabtu: 08.00 – 17.00 WIB (GMT+7)',
+        form_name: 'Nama Lengkap *',
+        form_company: 'Nama Perusahaan',
+        form_email: 'Email Bisnis *',
+        form_phone: 'Telepon / WhatsApp *',
+        form_country: 'Negara Tujuan *',
+        form_product: 'Produk yang Diminati *',
+        form_quantity: 'Estimasi Volume / MOQ',
+        form_message: 'Spesifikasi & Pesan *',
+        form_submit: 'Kirim Inquiry Bisnis',
+        err_required: 'Kolom ini wajib diisi.',
+        err_email: 'Masukkan alamat email yang valid.',
+        inq_modal_title: 'Inquiry Siap Dikirim!',
+        inq_modal_desc: 'Pada website produksi nanti, data ini otomatis tersimpan di database dan terkirim via SMTP email. Berikut pratinjau pesan Anda:',
+        inq_modal_mailto: 'Buka di Aplikasi Email',
+        inq_modal_close: 'Tutup',
+        footer_desc: 'Produsen briket & produk turunan kelapa berbasis di Wonogiri, Jawa Tengah. Menghadirkan standar kualitas ekspor untuk mitra lokal maupun global.',
+        footer_nav: 'Navigasi',
+        footer_cats: 'Kategori Produk',
+        footer_rights: 'Hak cipta dilindungi.'
+      }
+    };
+
+    // 2. PRODUCT DATA (All 8 exact products from client brief)
+    const products = [
+      {
+        id: 'briquette',
+        category: 'charcoal',
+        featured: true,
+        name: { en: 'Coconut Shell Briquette (Briket)', id: 'Briket Arang Kelapa (Shisha & BBQ)' },
+        highlight: { en: '7,200+ kcal/kg • Ash < 2.5%', id: '7.200+ kkal/kg • Abu < 2,5%' },
+        shortDesc: {
+          en: 'Premium 100% coconut shell cube & hexagonal briquettes for shisha/hookah and BBQ. Odorless, smokeless, and long burning.',
+          id: 'Briket kubus & heksagonal 100% tempurung kelapa untuk shisha dan BBQ. Tanpa bau, tanpa asap, dan bara tahan lama.'
+        },
+        moq: { en: 'Retail: 1 kg (Marketplace) | Export: 1 x 20ft FCL (18 Tons)', id: 'Retail: 1 kg (Marketplace) | Ekspor: 1 x 20ft FCL (18 Ton)' },
+        images: [
+          'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80',
+          'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80'
+        ],
+        fallbackText: 'Coconut+Briquette',
+        specs: [
+          { label: { en: 'Calorific Value', id: 'Nilai Kalori' }, value: '7,200 – 7,500 kcal/kg' },
+          { label: { en: 'Ash Content', id: 'Kadar Abu' }, value: '2.0% – 2.5% (White/Grey Ash)' },
+          { label: { en: 'Moisture Content', id: 'Kadar Air' }, value: 'Max 6%' },
+          { label: { en: 'Fixed Carbon', id: 'Karbon Tetap' }, value: 'Min 80%' },
+          { label: { en: 'Burning Time', id: 'Lama Nyala' }, value: '120 – 150 Minutes' },
+          { label: { en: 'Shapes', id: 'Bentuk' }, value: 'Cube (22/25/26mm), Hexagonal, Flat' }
+        ],
+        marketplaces: [
+          { platform: 'Tokopedia', color: 'bg-[#03AC0E] hover:bg-[#02910b]', url: 'https://www.tokopedia.com/' },
+          { platform: 'Shopee', color: 'bg-[#EE4D2D] hover:bg-[#d73e20]', url: 'https://shopee.co.id/' },
+          { platform: 'TikTok Shop', color: 'bg-[#111111] hover:bg-[#333333]', url: 'https://www.tiktok.com/' },
+          { platform: 'Alibaba', color: 'bg-[#FF6A00] hover:bg-[#e05d00]', url: 'https://www.alibaba.com/' }
+        ]
+      },
+      {
+        id: 'coconut-shell-charcoal',
+        category: 'charcoal',
+        featured: false,
+        name: { en: 'Coconut Shell Charcoal', id: 'Arang Tempurung Kelapa' },
+        highlight: { en: 'Fixed Carbon > 75% • Raw Lump', id: 'Karbon Tetap > 75% • Curah' },
+        shortDesc: {
+          en: 'Clean, sieved natural coconut shell charcoal ideal for activated carbon raw material, briquette feedstock, and industrial heating.',
+          id: 'Arang tempurung kelapa bersih dan terayak, ideal untuk bahan baku karbon aktif, briket, dan pemanas industri.'
+        },
+        moq: { en: 'Retail: 5 kg (Marketplace) | Export: 15 Tons', id: 'Retail: 5 kg (Marketplace) | Ekspor: 15 Ton' },
+        images: [
+          'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80'
+        ],
+        fallbackText: 'Coconut+Shell+Charcoal',
+        specs: [
+          { label: { en: 'Fixed Carbon', id: 'Karbon Tetap' }, value: 'Min 75%' },
+          { label: { en: 'Moisture Content', id: 'Kadar Air' }, value: 'Max 10%' },
+          { label: { en: 'Ash Content', id: 'Kadar Abu' }, value: 'Max 3%' },
+          { label: { en: 'Foreign Matter', id: 'Kotoran' }, value: '< 0.5%' },
+          { label: { en: 'Packaging', id: 'Kemasan' }, value: 'PP Woven Bag 25kg / 50kg' }
+        ],
+        marketplaces: [
+          { platform: 'Tokopedia', color: 'bg-[#03AC0E] hover:bg-[#02910b]', url: 'https://www.tokopedia.com/' },
+          { platform: 'Shopee', color: 'bg-[#EE4D2D] hover:bg-[#d73e20]', url: 'https://shopee.co.id/' },
+          { platform: 'Alibaba', color: 'bg-[#FF6A00] hover:bg-[#e05d00]', url: 'https://www.alibaba.com/' }
+        ]
+      },
+      {
+        id: 'granules',
+        category: 'charcoal',
+        featured: false,
+        name: { en: 'Charcoal Granules', id: 'Granul Arang Kelapa' },
+        highlight: { en: 'Mesh 4x8 to 8x30 • Sieved', id: 'Mesh 4x8 s/d 8x30 • Terayak' },
+        shortDesc: {
+          en: 'Precision-crushed and graded coconut shell charcoal granules for water filtration, activated carbon, and metallurgical applications.',
+          id: 'Granul arang tempurung kelapa hasil penggilingan & pengayakan presisi untuk filtrasi air dan karbon aktif.'
+        },
+        moq: { en: 'Retail: 5 kg | Export: 10 Tons (Jumbo Bag / PP Bag)', id: 'Retail: 5 kg | Ekspor: 10 Ton (Jumbo Bag / Karung PP)' },
+        images: [
+          'https://images.unsplash.com/photo-1615486511484-92e172cc4fe0?auto=format&fit=crop&w=800&q=80'
+        ],
+        fallbackText: 'Charcoal+Granules',
+        specs: [
+          { label: { en: 'Mesh Sizes', id: 'Ukuran Mesh' }, value: '4x8, 6x12, 8x30 (Custom Available)' },
+          { label: { en: 'Moisture Content', id: 'Kadar Air' }, value: 'Max 8%' },
+          { label: { en: 'Ash Content', id: 'Kadar Abu' }, value: 'Max 3%' },
+          { label: { en: 'Hardness', id: 'Kekerasan' }, value: 'Min 95%' }
+        ],
+        marketplaces: [
+          { platform: 'Tokopedia', color: 'bg-[#03AC0E] hover:bg-[#02910b]', url: 'https://www.tokopedia.com/' },
+          { platform: 'Alibaba', color: 'bg-[#FF6A00] hover:bg-[#e05d00]', url: 'https://www.alibaba.com/' }
+        ]
+      },
+      {
+        id: 'wood-charcoal',
+        category: 'charcoal',
+        featured: false,
+        name: { en: 'Wood Charcoal (Hardwood)', id: 'Arang Kayu Keras (Grade Restoran)' },
+        highlight: { en: 'High Heat • Restaurant BBQ', id: 'Panas Tinggi • Grade Restoran' },
+        shortDesc: {
+          en: 'Dense Indonesian hardwood charcoal (Tamarind / Halaban / Mahogany) producing steady high heat and authentic smoky aroma for grilling.',
+          id: 'Arang kayu keras Indonesia pilihan dengan panas stabil dan aroma panggangan alami, cocok untuk restoran & BBQ.'
+        },
+        moq: { en: 'Retail: 5 kg | Export: 1 x 20ft FCL', id: 'Retail: 5 kg | Ekspor: 1 x 20ft FCL' },
+        images: [
+          'https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=800&q=80'
+        ],
+        fallbackText: 'Wood+Charcoal',
+        specs: [
+          { label: { en: 'Calorific Value', id: 'Nilai Kalori' }, value: '6,800 – 7,100 kcal/kg' },
+          { label: { en: 'Moisture Content', id: 'Kadar Air' }, value: 'Max 8%' },
+          { label: { en: 'Ash Content', id: 'Kadar Abu' }, value: 'Max 4%' },
+          { label: { en: 'Lump Size', id: 'Ukuran Bongkahan' }, value: '5 – 15 cm (Restaurant Grade)' }
+        ],
+        marketplaces: [
+          { platform: 'Tokopedia', color: 'bg-[#03AC0E] hover:bg-[#02910b]', url: 'https://www.tokopedia.com/' },
+          { platform: 'Shopee', color: 'bg-[#EE4D2D] hover:bg-[#d73e20]', url: 'https://shopee.co.id/' }
+        ]
+      },
+      {
+        id: 'bamboo-charcoal',
+        category: 'charcoal',
+        featured: false,
+        name: { en: 'Bamboo Charcoal', id: 'Arang Bambu' },
+        highlight: { en: 'High Porosity • Eco-Purifier', id: 'Porositas Tinggi • Penyerap Bau' },
+        shortDesc: {
+          en: 'Naturally porous bamboo charcoal for air purification, humidity control, soil conditioning, and specialty grilling.',
+          id: 'Arang bambu berpori alami untuk penjernih udara, pengontrol kelembapan, pertanian, dan pemanggangan khusus.'
+        },
+        moq: { en: 'Retail: 2 kg | Export: 5 Tons', id: 'Retail: 2 kg | Ekspor: 5 Ton' },
+        images: [
+          'https://images.unsplash.com/photo-1508615039623-a25605d2b022?auto=format&fit=crop&w=800&q=80'
+        ],
+        fallbackText: 'Bamboo+Charcoal',
+        specs: [
+          { label: { en: 'Fixed Carbon', id: 'Karbon Tetap' }, value: 'Min 78%' },
+          { label: { en: 'Moisture Content', id: 'Kadar Air' }, value: 'Max 7%' },
+          { label: { en: 'Form', id: 'Bentuk' }, value: 'Tube / Split / Granules' },
+          { label: { en: 'Application', id: 'Aplikasi' }, value: 'Air/Water Purification, BBQ, Agriculture' }
+        ],
+        marketplaces: [
+          { platform: 'Tokopedia', color: 'bg-[#03AC0E] hover:bg-[#02910b]', url: 'https://www.tokopedia.com/' },
+          { platform: 'Alibaba', color: 'bg-[#FF6A00] hover:bg-[#e05d00]', url: 'https://www.alibaba.com/' }
+        ]
+      },
+      {
+        id: 'black-copra',
+        category: 'copra',
+        featured: false,
+        name: { en: 'Black Copra', id: 'Kopra Hitam (Black Copra)' },
+        highlight: { en: 'Oil Content 60–65% • Bulk B2B', id: 'Kadar Minyak 60–65% • Grosir B2B' },
+        shortDesc: {
+          en: 'Sun-dried and kiln-dried Indonesian black copra with high oil yield, specifically graded for crude coconut oil (CNO) extraction mills.',
+          id: 'Kopra hitam Indonesia dengan rendemen minyak tinggi, khusus untuk bahan baku pabrik ekstraksi minyak kelapa (CNO).'
+        },
+        moq: { en: 'Export / Bulk Only: Min 1 x 20ft FCL (12–14 Tons)', id: 'Khusus Ekspor / Curah: Min 1 x 20ft FCL (12–14 Ton)' },
+        images: [
+          'https://images.unsplash.com/photo-1581375074612-d1fd0e661aeb?auto=format&fit=crop&w=800&q=80'
+        ],
+        fallbackText: 'Black+Copra',
+        specs: [
+          { label: { en: 'Oil Content', id: 'Kadar Minyak' }, value: '60% – 65%' },
+          { label: { en: 'Moisture Content', id: 'Kadar Air' }, value: 'Max 7%' },
+          { label: { en: 'FFA (Free Fatty Acid)', id: 'Asam Lemak Bebas (FFA)' }, value: 'Max 3%' },
+          { label: { en: 'Packaging', id: 'Kemasan' }, value: 'PP Woven Bag 50kg / Bulk Container' }
+        ],
+        marketplaces: [] // Intentionally empty to demonstrate dynamic B2B-only conditional rendering
+      },
+      {
+        id: 'white-copra',
+        category: 'copra',
+        featured: false,
+        name: { en: 'White Copra (Edible Grade)', id: 'Kopra Putih (Grade Pangan)' },
+        highlight: { en: 'Moisture < 6% • Sulfur-Free', id: 'Kadar Air < 6% • Bebas Sulfur' },
+        shortDesc: {
+          en: 'Hygienically dried edible-grade white copra, sulfur-free and aflatoxin-free, suited for food processing and premium coconut oil.',
+          id: 'Kopra putih grade pangan yang dikeringkan higienis, bebas sulfur dan aflatoksin, cocok untuk industri makanan & minyak premium.'
+        },
+        moq: { en: 'Min 1 Ton (Wholesale) | Export: 1 x 20ft FCL', id: 'Min 1 Ton (Grosir) | Ekspor: 1 x 20ft FCL' },
+        images: [
+          'https://images.unsplash.com/photo-1580984969071-a8da5656c2fb?auto=format&fit=crop&w=800&q=80'
+        ],
+        fallbackText: 'White+Copra',
+        specs: [
+          { label: { en: 'Oil Content', id: 'Kadar Minyak' }, value: '65% – 68%' },
+          { label: { en: 'Moisture Content', id: 'Kadar Air' }, value: 'Max 6%' },
+          { label: { en: 'Color', id: 'Warna' }, value: 'Clean Natural White' },
+          { label: { en: 'Sulfur / Aflatoxin', id: 'Sulfur / Aflatoksin' }, value: 'Negative / Free' }
+        ],
+        marketplaces: [
+          { platform: 'Alibaba', color: 'bg-[#FF6A00] hover:bg-[#e05d00]', url: 'https://www.alibaba.com/' }
+        ]
+      },
+      {
+        id: 'cno',
+        category: 'oil',
+        featured: false,
+        pendingConfirm: true,
+        name: { en: 'CNO (Crude Coconut Oil)', id: 'CNO (Minyak Kelapa Mentah)' },
+        highlight: { en: 'FFA < 4% • Flexibag / Drum', id: 'FFA < 4% • Flexibag / Drum' },
+        shortDesc: {
+          en: 'Unrefined crude coconut oil extracted from selected Indonesian copra. Supplied for refineries, oleochemicals, and industrial manufacturing.',
+          id: 'Minyak kelapa mentah hasil ekstraksi kopra pilihan Indonesia untuk industri rafinasi, oleokimia, dan manufaktur.'
+        },
+        moq: { en: 'Bulk / Export Only: 1 x 20ft Flexibag (20–21 Tons) or Drums', id: 'Khusus Curah / Ekspor: 1 x 20ft Flexibag (20–21 Ton) atau Drum' },
+        images: [
+          'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80'
+        ],
+        fallbackText: 'Crude+Coconut+Oil+CNO',
+        specs: [
+          { label: { en: 'Free Fatty Acid (FFA)', id: 'Asam Lemak Bebas (FFA)' }, value: 'Max 4.0% (as Lauric)' },
+          { label: { en: 'Moisture & Impurities', id: 'Air & Kotoran' }, value: 'Max 0.5%' },
+          { label: { en: 'Iodine Value', id: 'Bilangan Iodin' }, value: '7.5 – 10.5' },
+          { label: { en: 'Packaging', id: 'Kemasan' }, value: '20ft Flexibag / 190kg Steel Drum / IBC Tank' }
+        ],
+        marketplaces: [] // Intentionally empty for B2B bulk export only
+      }
+    ];
+
+    // 3. STATE
+    let currentLang = 'en';
+    let currentCategory = 'all';
+    let activeModalProductId = null;
+
+    // 4. LANGUAGE SWITCHER
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+
+      // Update toggle buttons (desktop & mobile)
+      ['en', 'id'].forEach(l => {
+        const activeClasses = ['bg-forest', 'text-white', 'shadow-sm'];
+        const inactiveClasses = ['text-muted', 'hover:text-forest'];
+
+        const btnDesktop = document.getElementById(`lang-btn-${l}`);
+        const btnMobile = document.getElementById(`lang-btn-${l}-mobile`);
+
+        [btnDesktop, btnMobile].forEach(btn => {
+          if (!btn) return;
+          if (l === lang) {
+            btn.classList.add(...activeClasses);
+            btn.classList.remove(...inactiveClasses);
+          } else {
+            btn.classList.remove(...activeClasses);
+            btn.classList.add(...inactiveClasses);
+          }
+        });
+      });
+
+      // Translate static elements
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (i18n[lang][key]) {
+          el.textContent = i18n[lang][key];
+        }
+      });
+
+      // Translate placeholders
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+        const key = el.getAttribute('data-i18n-placeholder');
+        if (i18n[lang][key]) {
+          el.placeholder = i18n[lang][key];
+        }
+      });
+
+      // Re-render dynamic components
+      renderCatalog();
+      populateProductSelect();
+      if (activeModalProductId) {
+        openProductModal(activeModalProductId);
+      }
+    }
+
+    // 5. CATEGORY FILTERING & CATALOG RENDERING
+    function setCategory(cat) {
+      currentCategory = cat;
+      document.querySelectorAll('.category-tab').forEach(tab => {
+        tab.classList.remove('bg-forest', 'text-white', 'shadow-sm');
+        tab.classList.add('bg-surface', 'text-charcoal', 'hover:bg-gray-100', 'border', 'border-gray-200');
+      });
+      const activeTab = document.getElementById(`tab-${cat}`);
+      if (activeTab) {
+        activeTab.classList.add('bg-forest', 'text-white', 'shadow-sm');
+        activeTab.classList.remove('bg-surface', 'text-charcoal', 'hover:bg-gray-100', 'border', 'border-gray-200');
+      }
+      renderCatalog();
+    }
+
+    function resetCatalogFilters() {
+      document.getElementById('catalog-search').value = '';
+      setCategory('all');
+    }
+
+    function renderCatalog() {
+      const grid = document.getElementById('catalog-grid');
+      const emptyState = document.getElementById('catalog-empty');
+      const query = (document.getElementById('catalog-search').value || '').toLowerCase().trim();
+
+      const filtered = products.filter(p => {
+        const matchesCat = currentCategory === 'all' || p.category === currentCategory;
+        const matchesQuery =
+          !query ||
+          p.name[currentLang].toLowerCase().includes(query) ||
+          p.shortDesc[currentLang].toLowerCase().includes(query) ||
+          p.category.toLowerCase().includes(query);
+        return matchesCat && matchesQuery;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      grid.innerHTML = filtered.map(p => {
+        const hasMarketplace = p.marketplaces && p.marketplaces.length > 0;
+        const catLabel = p.category.charAt(0).toUpperCase() + p.category.slice(1);
+        return `
+          <article class="group bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-card hover:shadow-soft hover:border-leaf/40 transition-all flex flex-col">
+            <div class="relative aspect-[4/3] bg-charcoal overflow-hidden cursor-pointer" onclick="openProductModal('${p.id}')">
+              <img
+                src="${p.images[0]}"
+                alt="${p.name[currentLang]}"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='https://placehold.co/600x450/113818/FFFFFF?text=${p.fallbackText}';"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute top-3 left-3 flex flex-wrap gap-1.5">
+                <span class="px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider bg-white/95 text-forest rounded-lg shadow-sm">${catLabel}</span>
+                ${p.featured ? `<span class="px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider bg-leaf text-white rounded-lg shadow-sm">${i18n[currentLang].badge_featured}</span>` : ''}
+                ${p.pendingConfirm ? `<span class="px-2.5 py-1 text-[11px] font-bold bg-amber-100 text-amber-800 rounded-lg shadow-sm">${i18n[currentLang].badge_confirm}</span>` : ''}
+              </div>
+            </div>
+
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="text-base font-bold text-forest group-hover:text-leaf transition-colors cursor-pointer" onclick="openProductModal('${p.id}')">
+                  ${p.name[currentLang]}
+                </h3>
+                <p class="text-xs font-semibold text-leaf mt-1">${p.highlight[currentLang]}</p>
+                <p class="text-xs text-muted mt-2 line-clamp-2 leading-relaxed">${p.shortDesc[currentLang]}</p>
+              </div>
+
+              <div class="mt-4 pt-4 border-t border-gray-100 space-y-3">
+                <div class="flex items-center gap-1.5 text-[11px] font-semibold ${hasMarketplace ? 'text-forest' : 'text-muted'}">
+                  <span class="w-2 h-2 rounded-full ${hasMarketplace ? 'bg-leaf' : 'bg-gray-400'}"></span>
+                  <span>${hasMarketplace ? `${i18n[currentLang].badge_marketplace} (${p.marketplaces.length})` : i18n[currentLang].badge_b2b_only}</span>
+                </div>
+                <button
+                  type="button"
+                  onclick="openProductModal('${p.id}')"
+                  class="w-full py-2.5 px-4 text-xs font-bold text-forest bg-surface hover:bg-forest hover:text-white border border-gray-200 hover:border-forest rounded-xl transition-all"
+                >
+                  ${i18n[currentLang].view_details}
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // 6. PRODUCT DETAIL MODAL
+    function openProductModal(productId) {
+      const p = products.find(item => item.id === productId);
+      if (!p) return;
+      activeModalProductId = productId;
+
+      const modal = document.getElementById('product-modal');
+      const breadcrumb = document.getElementById('modal-breadcrumb');
+      const body = document.getElementById('modal-body');
+      const mobileBar = document.getElementById('modal-mobile-bar');
+      const catLabel = p.category.charAt(0).toUpperCase() + p.category.slice(1);
+      const hasMarketplace = p.marketplaces && p.marketplaces.length > 0;
+
+      breadcrumb.innerHTML = `
+        <span>${i18n[currentLang].nav_home}</span>
+        <span>/</span>
+        <span>${catLabel}</span>
+        <span>/</span>
+        <span class="font-semibold text-forest truncate">${p.name[currentLang]}</span>
+      `;
+
+      const specsRows = p.specs.map((s, idx) => `
+        <tr class="${idx % 2 === 0 ? 'bg-surface' : 'bg-white'}">
+          <td class="px-4 py-2.5 text-xs font-semibold text-forest w-2/5">${s.label[currentLang]}</td>
+          <td class="px-4 py-2.5 text-xs text-charcoal">${s.value}</td>
+        </tr>
+      `).join('');
+
+      const marketplaceHtml = hasMarketplace
+        ? `
+          <div id="modal-marketplace-section" class="bg-surface border border-gray-200 rounded-2xl p-4 sm:p-5">
+            <h4 class="text-sm font-bold text-forest">${i18n[currentLang].modal_marketplace_title}</h4>
+            <p class="text-xs text-muted mt-0.5">${i18n[currentLang].modal_marketplace_sub}</p>
+            <div class="flex flex-wrap gap-2.5 mt-3.5">
+              ${p.marketplaces.map(m => `
+                <a href="${m.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 text-xs font-bold text-white ${m.color} rounded-xl shadow-sm transition-all">
+                  <span>${m.platform}</span>
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </a>
+              `).join('')}
+            </div>
+          </div>
+        `
+        : `
+          <div class="bg-forest/5 border border-forest/15 rounded-2xl p-4 sm:p-5">
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 rounded-lg bg-forest text-white flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+              </div>
+              <div>
+                <h4 class="text-sm font-bold text-forest">${i18n[currentLang].modal_b2b_title}</h4>
+                <p class="text-xs text-muted mt-1 leading-relaxed">${i18n[currentLang].modal_b2b_desc}</p>
+              </div>
+            </div>
+          </div>
+        `;
+
+      body.innerHTML = `
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+          <!-- Image Preview -->
+          <div class="md:col-span-5 space-y-3">
+            <div class="aspect-[4/3] rounded-2xl overflow-hidden bg-charcoal border border-gray-200">
+              <img
+                id="modal-main-img"
+                src="${p.images[0]}"
+                alt="${p.name[currentLang]}"
+                onerror="this.onerror=null; this.src='https://placehold.co/600x450/113818/FFFFFF?text=${p.fallbackText}';"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            ${p.images.length > 1 ? `
+              <div class="flex gap-2">
+                ${p.images.map((img, i) => `
+                  <button type="button" onclick="document.getElementById('modal-main-img').src='${img}'" class="w-16 h-12 rounded-lg overflow-hidden border-2 ${i === 0 ? 'border-leaf' : 'border-gray-200'} hover:border-leaf">
+                    <img src="${img}" alt="Thumbnail ${i+1}" class="w-full h-full object-cover" />
+                  </button>
+                `).join('')}
+              </div>
+            ` : ''}
+          </div>
+
+          <!-- Product Info & CTAs -->
+          <div class="md:col-span-7 space-y-4">
+            <div>
+              <span class="inline-block px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider bg-leaf/10 text-leaf rounded-lg">${catLabel}</span>
+              <h3 id="modal-title" class="text-xl sm:text-2xl font-extrabold text-forest mt-2 font-heading">${p.name[currentLang]}</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">${p.shortDesc[currentLang]}</p>
+            </div>
+
+            <div class="bg-surface rounded-xl p-3.5 border border-gray-200">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-muted">${i18n[currentLang].modal_moq_label}</div>
+              <div class="text-xs sm:text-sm font-semibold text-forest mt-0.5">${p.moq[currentLang]}</div>
+            </div>
+
+            <!-- Desktop Inquiry CTA -->
+            <button
+              type="button"
+              onclick="inquireProduct('${p.id}')"
+              class="hidden sm:inline-flex w-full items-center justify-center gap-2 py-3 px-5 text-sm font-bold text-white bg-leaf hover:bg-leaf-hover rounded-xl shadow-md transition-all"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              <span>${i18n[currentLang].modal_inquire_btn}</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Dynamic Marketplace Section -->
+        ${marketplaceHtml}
+
+        <!-- Technical Specs Table -->
+        <div>
+          <h4 class="text-sm font-bold text-forest mb-3">${i18n[currentLang].modal_specs_title}</h4>
+          <div class="overflow-hidden rounded-2xl border border-gray-200">
+            <table class="w-full text-left border-collapse">
+              <tbody>${specsRows}</tbody>
+            </table>
+          </div>
+        </div>
+      `;
+
+      // Mobile Sticky Bottom Bar
+      mobileBar.innerHTML = `
+        ${hasMarketplace ? `
+          <button type="button" onclick="document.getElementById('modal-marketplace-section').scrollIntoView({behavior:'smooth'})" class="flex-1 py-3 px-3 text-xs font-bold text-forest bg-surface border border-gray-300 rounded-xl">
+            ${i18n[currentLang].modal_marketplace_btn} (${p.marketplaces.length})
+          </button>
+        ` : ''}
+        <button type="button" onclick="inquireProduct('${p.id}')" class="flex-1 py-3 px-4 text-xs font-bold text-white bg-leaf hover:bg-leaf-hover rounded-xl shadow-sm">
+          ${i18n[currentLang].modal_inquire_btn}
+        </button>
+      `;
+
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeProductModal() {
+      document.getElementById('product-modal').classList.add('hidden');
+      document.body.style.overflow = '';
+      activeModalProductId = null;
+    }
+
+    function inquireProduct(productId) {
+      closeProductModal();
+      const select = document.getElementById('inq-product');
+      if (select) {
+        select.value = productId;
+      }
+      document.getElementById('inquiry').scrollIntoView({ behavior: 'smooth' });
+      setTimeout(() => document.getElementById('inq-name').focus(), 500);
+    }
+
+    // 7. POPULATE INQUIRY PRODUCT DROPDOWN
+    function populateProductSelect() {
+      const select = document.getElementById('inq-product');
+      const currentVal = select.value;
+      select.innerHTML = products.map(p => `
+        <option value="${p.id}">${p.name[currentLang]}</option>
+      `).join('');
+      if (currentVal) select.value = currentVal;
+    }
+
+    // 8. INQUIRY FORM VALIDATION & SUBMISSION
+    document.getElementById('inquiry-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const fields = [
+        { id: 'inq-name', err: 'err-name', type: 'text' },
+        { id: 'inq-email', err: 'err-email', type: 'email' },
+        { id: 'inq-phone', err: 'err-phone', type: 'text' },
+        { id: 'inq-country', err: 'err-country', type: 'text' },
+        { id: 'inq-message', err: 'err-message', type: 'text' }
+      ];
+
+      let isValid = true;
+      fields.forEach(f => {
+        const input = document.getElementById(f.id);
+        const errEl = document.getElementById(f.err);
+        const val = input.value.trim();
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        const invalid = f.type === 'email' ? !emailRegex.test(val) : !val;
+        if (invalid) {
+          isValid = false;
+          errEl.classList.remove('hidden');
+          input.classList.add('border-red-500');
+        } else {
+          errEl.classList.add('hidden');
+          input.classList.remove('border-red-500');
+        }
+      });
+
+      if (!isValid) return;
+
+      const selectedProd = products.find(p => p.id === document.getElementById('inq-product').value);
+      const prodName = selectedProd ? selectedProd.name[currentLang] : 'General Inquiry';
+
+      const payload = {
+        Name: document.getElementById('inq-name').value.trim(),
+        Company: document.getElementById('inq-company').value.trim() || '-',
+        Email: document.getElementById('inq-email').value.trim(),
+        Phone: document.getElementById('inq-phone').value.trim(),
+        Country: document.getElementById('inq-country').value.trim(),
+        Product: prodName,
+        Volume: document.getElementById('inq-quantity').value.trim() || '-',
+        Message: document.getElementById('inq-message').value.trim()
+      };
+
+      const previewBox = document.getElementById('inquiry-preview-box');
+      previewBox.innerHTML = Object.entries(payload).map(([k, v]) => `
+        <div><span class="font-bold text-forest">${k}:</span> <span>${v}</span></div>
+      `).join('');
+
+      const subject = encodeURIComponent(`[Yebeco Inquiry] ${prodName} - ${payload.Company !== '-' ? payload.Company : payload.Name}`);
+      const bodyText = encodeURIComponent(
+        Object.entries(payload).map(([k, v]) => `${k}: ${v}`).join('\n')
+      );
+      document.getElementById('mailto-link').href = `mailto:sales@yebeco.com?subject=${subject}&body=${bodyText}`;
+
+      document.getElementById('inquiry-modal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    });
+
+    function closeInquiryModal() {
+      document.getElementById('inquiry-modal').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    // 9. MOBILE MENU TOGGLE
+    const mobileToggle = document.getElementById('mobile-menu-toggle');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+    mobileToggle.addEventListener('click', () => {
+      mobileDrawer.classList.toggle('hidden');
+    });
+    function closeMobileMenu() {
+      mobileDrawer.classList.add('hidden');
+    }
+
+    // Close modals on Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeProductModal();
+        closeInquiryModal();
+      }
+    });
+
+    // 10. INITIALIZE
+    document.getElementById('year').textContent = new Date().getFullYear();
+    setLanguage('en');
+  </script>
+</body>
+</html>
